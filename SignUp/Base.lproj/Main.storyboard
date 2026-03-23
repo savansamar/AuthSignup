@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="SignUp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC" userLabel="RootView">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="G5z-sC-7lk">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ahu-C2-OeD">
+                                        <rect key="frame" x="0.0" y="0.0" width="393" height="844"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" verticalHuggingPriority="251" horizontalCompressionResistancePriority="749" text="SignUp" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hgc-Jn-NFv">
+                                                <rect key="frame" x="16" y="80" width="114" height="44"/>
+                                                <fontDescription key="fontDescription" name="AvenirNext-Bold" family="Avenir Next" pointSize="32"/>
+                                                <color key="textColor" red="0.12189786585365851" green="0.12842450963594623" blue="0.13882812499999997" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="nor-KD-s50" customClass="DropdownTableView" customModule="SignUp" customModuleProvider="target">
+                                                <rect key="frame" x="287" y="80" width="90" height="45"/>
+                                                <color key="backgroundColor" systemColor="systemOrangeColor"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="90" id="FDX-6o-X5U"/>
+                                                    <constraint firstAttribute="height" constant="45" id="oPd-v2-Aab"/>
+                                                </constraints>
+                                            </view>
+                                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" userInteractionEnabled="NO" contentMode="scaleToFill" scrollEnabled="NO" editable="NO" text="Already have an account? Login" translatesAutoresizingMaskIntoConstraints="NO" id="F5t-0c-FYR">
+                                                <rect key="frame" x="16" y="124" width="361" height="30"/>
+                                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="30" id="laH-qD-Ty2"/>
+                                                </constraints>
+                                                <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <fontDescription key="fontDescription" name="AvenirNext-Medium" family="Avenir Next" pointSize="14"/>
+                                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                                            </textView>
+                                            <stackView opaque="NO" contentMode="scaleToFill" distribution="fillProportionally" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="AyU-Ag-lbI">
+                                                <rect key="frame" x="16" y="178" width="361" height="50"/>
+                                                <subviews>
+                                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="98F-uo-e3z" customClass="RadioOptionView" customModule="SignUp" customModuleProvider="target">
+                                                        <rect key="frame" x="0.0" y="0.0" width="175.66666666666666" height="50"/>
+                                                        <color key="backgroundColor" systemColor="systemGray3Color"/>
+                                                    </view>
+                                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Q6Z-L4-9bd" customClass="RadioOptionView" customModule="SignUp" customModuleProvider="target">
+                                                        <rect key="frame" x="185.66666666666663" y="0.0" width="175.33333333333337" height="50"/>
+                                                        <color key="backgroundColor" systemColor="systemGray3Color"/>
+                                                    </view>
+                                                </subviews>
+                                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="50" id="OTK-3h-1Ra"/>
+                                                </constraints>
+                                            </stackView>
+                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="12" translatesAutoresizingMaskIntoConstraints="NO" id="5SX-9o-WnS" userLabel="InputFieldStackView">
+                                                <rect key="frame" x="16" y="248" width="361" height="576"/>
+                                                <subviews>
+                                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="EGz-gd-1i2" userLabel="Mosque Name" customClass="InputTextView" customModule="SignUp" customModuleProvider="target">
+                                                        <rect key="frame" x="0.0" y="0.0" width="361" height="50"/>
+                                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" constant="50" id="C09-r2-MD5"/>
+                                                        </constraints>
+                                                    </view>
+                                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="xpc-uo-gxG" userLabel="Address" customClass="InputTextView" customModule="SignUp" customModuleProvider="target">
+                                                        <rect key="frame" x="0.0" y="62" width="361" height="50"/>
+                                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" constant="50" id="3zL-pD-WFV"/>
+                                                        </constraints>
+                                                    </view>
+                                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MS9-Hf-gSY" userLabel="First Name" customClass="InputTextView" customModule="SignUp" customModuleProvider="target">
+                                                        <rect key="frame" x="0.0" y="124" width="361" height="50"/>
+                                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" constant="50" id="D8f-jG-r4f"/>
+                                                        </constraints>
+                                                    </view>
+                                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Bmr-Ky-mc3" userLabel="Last Name" customClass="InputTextView" customModule="SignUp" customModuleProvider="target">
+                                                        <rect key="frame" x="0.0" y="186" width="361" height="50"/>
+                                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" constant="50" id="u2u-nS-W5a"/>
+                                                        </constraints>
+                                                    </view>
+                                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="goG-1B-Clj" userLabel="Email" customClass="InputTextView" customModule="SignUp" customModuleProvider="target">
+                                                        <rect key="frame" x="0.0" y="248" width="361" height="50"/>
+                                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" constant="50" id="cxS-9M-KON"/>
+                                                        </constraints>
+                                                    </view>
+                                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="6A7-v8-Hng" userLabel="Password" customClass="InputTextView" customModule="SignUp" customModuleProvider="target">
+                                                        <rect key="frame" x="0.0" y="310" width="361" height="50"/>
+                                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" constant="50" id="eGg-2k-dfw"/>
+                                                        </constraints>
+                                                    </view>
+                                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="b6r-MH-ZpN" userLabel="ConfirmPassword" customClass="InputTextView" customModule="SignUp" customModuleProvider="target">
+                                                        <rect key="frame" x="0.0" y="372" width="361" height="50"/>
+                                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" constant="50" id="1cJ-2c-yNq"/>
+                                                        </constraints>
+                                                    </view>
+                                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Rvr-Q7-bcb" userLabel="MobilePassword" customClass="InputTextView" customModule="SignUp" customModuleProvider="target">
+                                                        <rect key="frame" x="0.0" y="434" width="361" height="50"/>
+                                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                        <constraints>
+                                                            <constraint firstAttribute="height" constant="50" id="ij9-nn-8u3"/>
+                                                        </constraints>
+                                                    </view>
+                                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="e3V-7r-7cf">
+                                                        <rect key="frame" x="0.0" y="496" width="361" height="80"/>
+                                                        <subviews>
+                                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="dph-6K-xpp">
+                                                                <rect key="frame" x="134.33333333333334" y="20.666666666666625" width="92.666666666666657" height="38.666666666666657"/>
+                                                                <color key="tintColor" name="Button"/>
+                                                                <state key="normal" title="Button"/>
+                                                                <buttonConfiguration key="configuration" style="filled">
+                                                                    <attributedString key="attributedSubtitle">
+                                                                        <fragment content="Register">
+                                                                            <attributes>
+                                                                                <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                                                <font key="NSFont" size="18" name="AvenirNext-DemiBold"/>
+                                                                                <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                                                            </attributes>
+                                                                        </fragment>
+                                                                    </attributedString>
+                                                                </buttonConfiguration>
+                                                                <connections>
+                                                                    <action selector="onPressRegister:" destination="BYZ-38-t0r" eventType="touchUpInside" id="BUa-av-AzC"/>
+                                                                </connections>
+                                                            </button>
+                                                        </subviews>
+                                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                        <constraints>
+                                                            <constraint firstItem="dph-6K-xpp" firstAttribute="centerY" secondItem="e3V-7r-7cf" secondAttribute="centerY" id="4BF-hN-H3I"/>
+                                                            <constraint firstAttribute="height" constant="80" id="7BT-Mm-6vz"/>
+                                                            <constraint firstItem="dph-6K-xpp" firstAttribute="centerX" secondItem="e3V-7r-7cf" secondAttribute="centerX" id="MRg-aJ-Sag"/>
+                                                        </constraints>
+                                                    </view>
+                                                </subviews>
+                                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                            </stackView>
+                                        </subviews>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                        <constraints>
+                                            <constraint firstItem="nor-KD-s50" firstAttribute="top" secondItem="hgc-Jn-NFv" secondAttribute="top" id="7Ev-Gu-KyV"/>
+                                            <constraint firstItem="5SX-9o-WnS" firstAttribute="top" secondItem="AyU-Ag-lbI" secondAttribute="bottom" constant="20" id="EZh-bC-XNS"/>
+                                            <constraint firstItem="hgc-Jn-NFv" firstAttribute="top" secondItem="ahu-C2-OeD" secondAttribute="top" constant="80" id="Eos-3U-TCU"/>
+                                            <constraint firstItem="F5t-0c-FYR" firstAttribute="top" secondItem="hgc-Jn-NFv" secondAttribute="bottom" id="Oci-eA-Oeu"/>
+                                            <constraint firstItem="F5t-0c-FYR" firstAttribute="leading" secondItem="ahu-C2-OeD" secondAttribute="leading" constant="16" id="PSn-Ur-yzM"/>
+                                            <constraint firstItem="hgc-Jn-NFv" firstAttribute="leading" secondItem="ahu-C2-OeD" secondAttribute="leading" constant="16" id="SAr-PV-Fbf"/>
+                                            <constraint firstItem="nor-KD-s50" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="hgc-Jn-NFv" secondAttribute="trailing" constant="8" id="XxZ-J0-v4Z"/>
+                                            <constraint firstAttribute="trailing" secondItem="AyU-Ag-lbI" secondAttribute="trailing" constant="16" id="Zkj-xD-SDy"/>
+                                            <constraint firstAttribute="bottom" secondItem="5SX-9o-WnS" secondAttribute="bottom" constant="20" id="hrf-bN-GOm"/>
+                                            <constraint firstAttribute="trailing" secondItem="5SX-9o-WnS" secondAttribute="trailing" constant="16" id="jLR-Ba-9cI"/>
+                                            <constraint firstItem="5SX-9o-WnS" firstAttribute="leading" secondItem="ahu-C2-OeD" secondAttribute="leading" constant="16" id="jdb-km-zBH"/>
+                                            <constraint firstItem="AyU-Ag-lbI" firstAttribute="leading" secondItem="ahu-C2-OeD" secondAttribute="leading" constant="16" id="vVo-mE-MBF"/>
+                                            <constraint firstItem="AyU-Ag-lbI" firstAttribute="top" secondItem="F5t-0c-FYR" secondAttribute="bottom" constant="24" id="xeX-Ap-7jn"/>
+                                            <constraint firstAttribute="trailing" secondItem="nor-KD-s50" secondAttribute="trailing" constant="16" id="yY0-yb-6F3"/>
+                                            <constraint firstAttribute="trailing" secondItem="F5t-0c-FYR" secondAttribute="trailing" constant="16" id="zZJ-wy-JYs"/>
+                                        </constraints>
+                                    </view>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="trailing" secondItem="ahu-C2-OeD" secondAttribute="trailing" id="N4H-OD-ohY"/>
+                                    <constraint firstItem="ahu-C2-OeD" firstAttribute="leading" secondItem="G5z-sC-7lk" secondAttribute="leading" id="f9v-YE-h1W"/>
+                                    <constraint firstItem="ahu-C2-OeD" firstAttribute="top" secondItem="G5z-sC-7lk" secondAttribute="top" id="gpc-G5-7xO"/>
+                                    <constraint firstAttribute="bottom" secondItem="ahu-C2-OeD" secondAttribute="bottom" id="ksM-n2-Cle"/>
+                                    <constraint firstItem="ahu-C2-OeD" firstAttribute="width" secondItem="G5z-sC-7lk" secondAttribute="width" id="tcx-kS-1Qs"/>
+                                    <constraint firstItem="ahu-C2-OeD" firstAttribute="height" secondItem="G5z-sC-7lk" secondAttribute="height" priority="250" id="vOP-kE-JdO"/>
+                                </constraints>
+                            </scrollView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="G5z-sC-7lk" firstAttribute="trailing" secondItem="8bC-Xf-vdC" secondAttribute="trailing" id="7iI-4Y-89t"/>
+                            <constraint firstItem="G5z-sC-7lk" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" id="GDp-lm-moP"/>
+                            <constraint firstItem="G5z-sC-7lk" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" id="JgH-dg-jxR"/>
+                            <constraint firstAttribute="bottom" secondItem="G5z-sC-7lk" secondAttribute="bottom" id="eGd-U8-YYO"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="collegeOption" destination="Q6Z-L4-9bd" id="bTM-Gm-gaJ"/>
+                        <outlet property="confirmPassword" destination="b6r-MH-ZpN" id="adb-58-s2B"/>
+                        <outlet property="dropdownHeightConstraint" destination="oPd-v2-Aab" id="Kd2-Iy-SYz"/>
+                        <outlet property="email" destination="goG-1B-Clj" id="NnN-Tk-M2J"/>
+                        <outlet property="firstName" destination="MS9-Hf-gSY" id="Ccc-ru-6df"/>
+                        <outlet property="inputFieldStackView" destination="5SX-9o-WnS" id="wzm-ry-4e0"/>
+                        <outlet property="languageDropdown" destination="nor-KD-s50" id="2PH-89-l8f"/>
+                        <outlet property="lastName" destination="Bmr-Ky-mc3" id="LdR-Pv-tcy"/>
+                        <outlet property="mobilePassword" destination="Rvr-Q7-bcb" id="IzU-V9-EbM"/>
+                        <outlet property="mosqueAddress" destination="xpc-uo-gxG" id="F4k-gD-4tr"/>
+                        <outlet property="mosqueName" destination="EGz-gd-1i2" id="Exb-TG-M1Y"/>
+                        <outlet property="mosuqueOption" destination="98F-uo-e3z" id="sha-n0-6uK"/>
+                        <outlet property="password" destination="6A7-v8-Hng" id="VYB-ek-uFU"/>
+                        <outlet property="registerButton" destination="dph-6K-xpp" id="KUf-ad-KKv"/>
+                        <outlet property="signupDescriptionView" destination="F5t-0c-FYR" id="lgK-Lf-cCK"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-3382" y="-184"/>
+        </scene>
+    </scenes>
+    <resources>
+        <namedColor name="Button">
+            <color red="0.12941176470588237" green="0.65490196078431373" blue="0.50980392156862742" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemGray3Color">
+            <color red="0.78039215689999997" green="0.78039215689999997" blue="0.80000000000000004" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemOrangeColor">
+            <color red="1" green="0.58431372550000005" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

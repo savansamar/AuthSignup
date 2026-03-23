@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="RadioOptionView" customModule="SignUp" customModuleProvider="target">
+            <connections>
+                <outlet property="containerView" destination="h3k-hL-COV" id="0WA-ht-oFC"/>
+                <outlet property="iconImageView" destination="hvK-Qj-rJ2" id="X9b-ub-bGv"/>
+                <outlet property="titleLabel" destination="hCL-HH-0ST" id="0aS-GN-Lyq"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB">
+            <rect key="frame" x="0.0" y="0.0" width="571" height="127"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" horizontalHuggingPriority="249" horizontalCompressionResistancePriority="1000" translatesAutoresizingMaskIntoConstraints="NO" id="h3k-hL-COV">
+                    <rect key="frame" x="0.0" y="0.0" width="571" height="127"/>
+                    <subviews>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="SelectedRadio" translatesAutoresizingMaskIntoConstraints="NO" id="hvK-Qj-rJ2">
+                            <rect key="frame" x="16" y="51.666666666666664" width="24" height="23.999999999999993"/>
+                            <constraints>
+                                <constraint firstAttribute="width" secondItem="hvK-Qj-rJ2" secondAttribute="height" multiplier="1:1" id="Xqp-r0-mCF"/>
+                                <constraint firstAttribute="height" constant="24" id="gHc-Gm-hMi"/>
+                            </constraints>
+                        </imageView>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" horizontalCompressionResistancePriority="1000" text="College/University" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hCL-HH-0ST">
+                            <rect key="frame" x="56" y="52.666666666666664" width="499" height="21.999999999999993"/>
+                            <fontDescription key="fontDescription" name="AvenirNext-DemiBold" family="Avenir Next" pointSize="16"/>
+                            <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <constraints>
+                        <constraint firstItem="hCL-HH-0ST" firstAttribute="leading" secondItem="hvK-Qj-rJ2" secondAttribute="trailing" constant="16" id="EVL-3X-MUi"/>
+                        <constraint firstItem="hCL-HH-0ST" firstAttribute="centerY" secondItem="h3k-hL-COV" secondAttribute="centerY" id="Uzl-cf-MZh"/>
+                        <constraint firstAttribute="trailing" secondItem="hCL-HH-0ST" secondAttribute="trailing" constant="16" id="gdG-pf-saH"/>
+                        <constraint firstItem="hvK-Qj-rJ2" firstAttribute="centerY" secondItem="h3k-hL-COV" secondAttribute="centerY" id="j7I-13-q9o"/>
+                        <constraint firstItem="hvK-Qj-rJ2" firstAttribute="leading" secondItem="h3k-hL-COV" secondAttribute="leading" constant="16" id="sf0-XI-5QS"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="h3k-hL-COV" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="Jg8-RP-Ww2"/>
+                <constraint firstAttribute="bottom" secondItem="h3k-hL-COV" secondAttribute="bottom" id="Lay-fq-Qc6"/>
+                <constraint firstItem="h3k-hL-COV" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" id="bQJ-gL-jjU"/>
+                <constraint firstAttribute="trailing" secondItem="h3k-hL-COV" secondAttribute="trailing" id="s5a-bz-s1g"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="661.83206106870227" y="182.74647887323945"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="SelectedRadio" width="32" height="32"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
